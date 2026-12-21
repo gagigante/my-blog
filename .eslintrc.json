@@ -20,14 +20,15 @@
     "sourceType": "module"
   },
   "plugins": [
-    "react", 
+    "react",
     "@typescript-eslint",
     "prettier",
-    "react-hooks",
-    "@typescript-eslint",
-    "import-helpers"
+    "react-hooks"
   ],
   "settings": {
+    "react": {
+      "version": "detect"
+    },
     "import/resolver": {
       "typescript": {}
     }
